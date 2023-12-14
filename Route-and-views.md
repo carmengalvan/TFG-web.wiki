@@ -5,10 +5,30 @@ These are some orientative tables with the app routes and views structure.
 - View: component rendered by the page
 - View path: path where the view component lives
 
-## Guest routes
+## User routes
 
 | Route | Path | View | View path |
 | --- | --- | --- | --- |
 | Sign in | `/sign-in` | `<SignInView/>` | `/src/containers/views/guest/SignIn` |
 | Change password | `/change-password` | `<ChangePasswordView/>` | `/src/containers/views/guest/ChangePassword` |
 | Recover password | `/recover-password` | `<RecoverPasswordView/>` | `/src/containers/views/guest/RecoverPassword` |
+| Profile | `/profile`| `<ProfileView/>`| `/src/containers/views/guest/Profile` |
+| Profile settings | `/profile/settings` | `<ProfileSettingsView/>` | `/src/containers/views/guest/Settings` |
+| Logout | `/logout` | `<LogoutView/>` | `/src/containers/views/common/Logout` |
+
+## Resources
+| Route | Path | View | View path |
+| --- | --- | --- | --- |
+| Home | `/home`| `<MyResourcesView/>`| `/src/containers/views/admin/MyResources` |
+| Resource edit | `/resource/[id]/edit` | `<ResourceView/>` | `/src/containers/views/admin/Resource/Settings` |
+| New resource | `/resource/new` | `<ResourceView/>` | `/src/containers/views/admin/Resource` |
+| - | `/resource/new/day_availability` | `<DayAvailabilityView/>` | `/src/container/views/admin/DayAvailability` |
+| - | `resource/new/exceptions` | `<DayAvailabilitySettingsView/>` | `/src/container/views/admin/DayAvailability/Settings` |
+
+## Reservation
+| Route | Path | View | View path |
+| --- | --- | --- | --- |
+| Resources by user | `/[username]/resources` | `<ResourceReservationView/>` | `/src/containers/views/common/ResourceReservation` |
+| Reservation | `/[username]/resources/[id]` | `<ReservedSlotView/>` | `/src/containers/views/common/ReservedSlot` |
+| - | `/[username]/resources/[id]/new_slot` | `<ReservedSlotView/>` | `/src/containers/views/common/ReservedSlot` |
+| - | `/reservedSlot/[id]` | `<ReservedSlotView/>` | `/src/containers/views/common/ReservedSlot` |
