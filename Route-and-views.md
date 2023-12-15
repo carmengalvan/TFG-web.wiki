@@ -28,7 +28,7 @@ These are some orientative tables with the app routes and views structure.
 ## Reservation
 | Route | Path | View | View path |
 | --- | --- | --- | --- |
-| Resources by user | `/[username]/resources` | `<ResourceReservationView/>` | `/src/containers/views/common/ResourceReservation` |
-| Reservation | `/[username]/resources/[id]` | `<ReservedSlotView/>` | `/src/containers/views/common/ReservedSlot` |
-| - | `/[username]/resources/[id]/new_slot` | `<ReservedSlotView/>` | `/src/containers/views/common/ReservedSlot` |
-| - | `/[username]/resources/[id]/reservedSlot/[id]` | `<ReservedSlotView/>` | `/src/containers/views/common/ReservedSlot` |
+| Resources by user | `/user/[username]/resources` | `<ResourceReservationView/>` | `/src/containers/views/common/ResourceReservation` |
+| Reservation | `/user/[username]/resources/[id]` | `<ReservedSlotView/>` | `/src/containers/views/common/ReservedSlot` |
+| - | `/user/[username]/resources/[id]/new_slot` | `<ReservedSlotView/>` | `/src/containers/views/common/ReservedSlot` |
+| - | `/user/[username]/resources/[id]/reservedSlot/[id]` | `<ReservedSlotView/>` | `/src/containers/views/common/ReservedSlot` |
