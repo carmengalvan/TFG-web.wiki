@@ -14,13 +14,13 @@ These are some orientative tables with the app routes and views structure.
 | Recover password | `/recover-password` | `<RecoverPasswordView/>` | `/src/containers/views/guest/RecoverPassword` |
 | Profile | `/profile`| `<ProfileView/>`| `/src/containers/views/guest/Profile` |
 | Profile settings | `/profile/settings` | `<ProfileSettingsView/>` | `/src/containers/views/guest/Settings` |
-| Logout | `/logout` | `<LogoutView/>` | `/src/containers/views/common/Logout` |
+| Logout | `/logout` | `<LogoutView/>` | `/src/containers/views/guest/Logout` |
 
 ## Resources
 | Route | Path | View | View path |
 | --- | --- | --- | --- |
 | Home | `/home`| `<MyResourcesView/>`| `/src/containers/views/admin/MyResources` |
-| Resource edit | `/resource/[id]/edit` | `<ResourceView/>` | `/src/containers/views/admin/Resource/Settings` |
+| Resource edit | `/resource/[id]/edit` | `<MyResourcesView/>` | `/src/containers/views/admin/MyResources/Settings` |
 | New resource | `/resource/new` | `<ResourceView/>` | `/src/containers/views/admin/Resource` |
 | - | `/resource/new/day_availability` | `<DayAvailabilityView/>` | `/src/container/views/admin/DayAvailability` |
 | - | `resource/new/exceptions` | `<DayAvailabilitySettingsView/>` | `/src/container/views/admin/DayAvailability/Settings` |
