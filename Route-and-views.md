@@ -18,7 +18,7 @@ These are some orientative tables with the app routes and views structure.
 ## Resources
 | Route | Path | View | View path |
 | --- | --- | --- | --- |
-| Home | `/home`| `<MyResourcesView/>`| `/src/containers/views/MyResources` |
+| Home | `/`| `<MyResourcesView/>`| `/src/containers/views/MyResources` |
 | Resource edit | `/resource/[id]/edit` | `<MyResourcesView/>` | `/src/containers/views/MyResources/Settings` |
 | New resource | `/resource/new` | `<MyResourcesView/>` | `/src/containers/views/MyResources` |
 | - | `/resource/new` | `<DayAvailabilityView/>` | `/src/container/views/DayAvailability` |
