@@ -10,7 +10,7 @@ These are some orientative tables with the app routes and views structure.
 | Route | Path | View | View path |
 | --- | --- | --- | --- |
 | Sign up | `/sign-up` | `<SignUpView/>` | `/src/containers/views/public/SignUp` |
-| Sign in | `/sign-in` | `<SignInView/>` | `/src/containers/views/public/SignIn
+| Sign in | `/sign-in` | `<SignInView/>` | `/src/containers/views/public/SignIn`
 | Change password | `/change-password` | `<ChangePasswordView/>` | `/src/containers/views/public/ChangePassword` |
 | Recover password | `/recover-password` | `<RecoverPasswordView/>` | `/src/containers/views/public/RecoverPassword` |
 | Profile | `/profile`| `<ProfileView/>`| `/src/containers/views/public/Profile` |
